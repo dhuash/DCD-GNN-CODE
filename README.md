@@ -1,4 +1,4 @@
-# TFE-GNN
+# DCD-GNN
 
 ## Requirements
 
